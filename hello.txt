@@ -1,0 +1,13 @@
+I spent every summer of my childhood in my father’s woodworking shop. He’s a craftsman: everything that came out of that workshop started from raw material and slowly took shape through an almost obsessive attention to detail. My father always invested heavily in learning and spent a lot of time experimenting: new technologies, materials, hardware, varnishes.
+
+When I started working as a software engineer, I realized I was very similar to him. I studied constantly, spending nights reading and experimenting to understand the why behind things. It was a passion, and I always believed that was the right way to approach the craft.
+
+Twenty years ago, being a software engineer was still something unusual. Most of the people entering the field were those who had been tinkering with computers since childhood. We were labeled as “nerds”, and it was hardly considered a real job.
+
+But it was also a time when people would meet after work to talk about code. Heated debates about the “right” way to structure a module. We read software architecture books together for fun and aspired to become at least as good as the engineers we admired. I loved that energy. The feeling that we were all in the same boat, pushing each other to improve.
+
+Today it’s one of the most popular career paths in the world. It pays well and is accessible through bootcamps and online courses. That’s a positive thing: it means the field is more diverse, more inclusive, and more representative of the real world.
+
+But it also means the average motivation has shifted. The plumber doesn’t read fluid dynamics on the weekend. The accountant doesn’t study tax law for fun after dinner. We don’t consider them lazy or uninterested because of that. They do their job, they do it well, and then they go home.
+
+Software engineering has reached the same point. People who spend their evenings exploring new tools, who genuinely enjoy going deep into infrastructure, still exist but they are far fewer. They’ve gone from being the norm to being the exception. You can see it even in the fact that nowadays it hardly takes more than a couple of words to explain what you do for a living.
