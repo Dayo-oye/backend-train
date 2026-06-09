@@ -268,20 +268,20 @@ async function runHealthCheckReport() {
 // * Error Handling in Async Code (try/catch)
 // In Asynchronous JS  (using async/await). error don't happen immediately, so traditional error handling won't always catch them unless explicitly structured to do so. Wrapping your await calls in a try/catch block ensures instead of breaking your app.
 
-const fetchUserData = async () => {
-    throw new Error("Database connection failed!");
-};
+// const fetchUserData = async () => {
+//     throw new Error("Database connection failed!");
+// };
 
-async function handleRequest() {
-    try {
-        console.log("Fetching user...");
-        const data = await fetchUserData();
-        console.log("Success:", data);
-        } catch (error) {
-        console.log("Caught and error:", error.message);
-    }
-}
-handleRequest();
+// async function handleRequest() {
+//     try {
+//         console.log("Fetching user...");
+//         const data = await fetchUserData();
+//         console.log("Success:", data);
+//         } catch (error) {
+//         console.log("Caught and error:", error.message);
+//     }
+// }
+// handleRequest();
 
 // *** Streams: Readable, Writeable, Transform 
 // There are three main types of streams you willuse in Node:
@@ -289,6 +289,33 @@ handleRequest();
     // -> Writeable: Streams you write data to(e.g., writing a file, sending an HTTP response)
     // -> Transfotm: A stream that modifies the data as it passes from readable to writeable (e.g, compressing a file, changing text format)
 
-    const fs = require('fs');
+//     const fs = require('fs');
+// const { Transform } = require('stream');
     
-    const readStream = fs.createReadStream('input.txt');
+    // Readable: Read a file chunk by chunk
+    // const readStream = fs.createReadStream('input.txt');
+
+    // // Writeable: write to a new file chunk by chunk
+    // const writeStream = fs.createWriteStream('output.txt');
+
+    // const upperCaseTransform = new Transform({
+    //     transform(chunk, encoding, callback){
+    //         const upperChunk = chunk.toString().toUpperCase();
+    //         callback(null, upperChunk);
+    //     }
+    // });
+
+    // Take every chunk from the read stream and send it to the transform stream
+    // readStream.pipe(upperCaseTransform).pipe(writeStream)
+
+    // * Worker Threads Overview
+// -> Worker: A class used to create a brand new background thread
+// -> isMainThread: A boolean (true or false) that tells us where this code is currently running, it is running in the primary application (Main Thread), or in the background (Worker Thread)
+// -> parentPort: A communication channel: The background worker uses this to send message back to the main Thread.
+const {Worker, isMainThread, parentPort} = require('worker_threads');
+
+if (isMainThread){
+    console.log("Main: Starting a heavy background task...");
+
+    const worker = new Worker(__filename);
+}
